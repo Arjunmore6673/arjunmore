@@ -1,0 +1,76 @@
+﻿ARJUN MORE
+Frontend Engineer |  +91-7066064461 |  rockajm@gmail.com |  http://linkedin.com/in/arjun-more  | Pune, Maharashtra, India
+SUMMARY
+Full-Stack Software Engineer with 7+ years of experience building scalable web and mobile applications serving 1M+ users across multiple countries. Strong expertise in React.js, React Native, Android Native (Java), Next.js, and Spring Boot, with proven success delivering high-impact products in fintech and enterprise domains. Skilled in microservices, REST APIs, GraphQL, AWS cloud deployment (Certified Cloud Practitioner), and clean architecture. Track record of reducing production bugs by 35%, improving performance by 25%, and accelerating feature delivery across cross-functional Agile teams.
+
+
+TECHNICAL SKILLS
+Frontend: React.js, Next.js, HTML5, CSS3, JavaScript (ES6+), TypeScript, WCAG 2.1 AA Accessibility
+Mobile: React Native, Android Native (Java), Expo, iOS/ Android Development, Cross-Platform Mobile Apps
+State Management: Redux, Redux Saga and Thunk, Context API
+Backend: Spring Boot, Java, REST APIs, GraphQL, Microservices Architecture
+Testing: Jest, React Testing Library, Unit Testing, Integration Testing, TDD
+Databases: MySQL, PostgreSQL, Firebase Firestore, Firebase Realtime Database, Firebase Auth, NoSQL
+Cloud and DevOps: AWS (Certified Cloud Practitioner), Docker, Kubernetes, CI/CD Pipelines, Jenkins, GitHub Actions
+Build Tools: Webpack, Babel, Metro, Lerna, Monorepo Architecture
+Tools: Git, Postman, Jira, Confluence, Chrome DevTools, Sentry, Firebase Crashlytics
+Methodologies: Agile, Scrum, Clean Architecture, TDD
+
+
+PROFESSIONAL EXPERIENCE
+WESTERN UNION | Associate developer          April 2023– Present.
+- Built scalable web and mobile applications using React.js, React Native, and TypeScript within a Lerna monorepo architecture, serving 1M+ users globally.
+- Developed Redux Saga workflows for complex asynchronous state management, reducing data-fetching errors by 20%.
+- Delivered 5 successful country launches across LATAM and APAC regions, ensuring regulatory compliance and localization support.
+- Created 20+ reusable React Native components with comprehensive unit tests, improving feature rollout speed by 15%.
+- Reduced production bugs by 35% through rigorous testing with Jest and React Testing Library, and structured code reviews.
+- Integrated REST and GraphQL APIs using Axios and Apollo Client, handling 50+ API endpoints across microservices.
+- Achieved WCAG 2.1 AA accessibility compliance across 15+ screens, improving usability for diverse user groups.
+- Applied clean architecture and Test-Driven Development (TDD) practices for maintainable codebases with 80%+ test coverage.
+- Mentored junior developers through code reviews and onboarding sessions, reducing ramp-up time by 30%.
+
+METACUBE SOFTWARE PVT LTD  | Software engineer        July 2021– April 2023.
+- Built responsive, desktop-first UI with React.js and TypeScript, improving page load performance by 25%.
+- Integrated RESTful APIs using Redux Thunk, React Hooks, and structured JSON data handling across 10+ modules.
+- Delivered 200+ Jira tickets covering features, enhancements, and bug fixes with a 98% on-time delivery rate.
+- Improved application stability with comprehensive unit tests using Jest and React Testing Library, achieving 75%+ code coverage.
+- Collaborated with international clients across 3 time zones, maintaining 95%+ client satisfaction scores.
+- Participated in Agile ceremonies including sprint planning, retrospectives, and daily stand-ups within a 10-member cross-functional team.
+
+
+
+
+
+
+
+
+
+
+CHIRPN IT SOLUTION | Associate developer L1 Mobile Hybrid                               May 2020 - July 2021.
+- Developed 5 React Native cross-platform apps (iOS and Android) from concept to production launch, spanning e-commerce, sports, and utility domains.
+- Integrated Android Native (Java) modules within React Native applications for performance-critical, platform-level features.
+- Designed and deployed Spring Boot REST APIs for a sports platform, supporting 5,000+ active users with scalable architecture on AWS.
+- Released applications on Google Play Store and Apple App Store, achieving 5,000+ downloads and 4.2+ star ratings.
+- Implemented in-app payments using Razorpay and Paytm, and real-time chat using Firebase Realtime Database and Push Notifications.
+- Built secure authentication flows with Firebase Auth and token-based API integration.
+- Deployed applications on AWS EC2 and S3, ensuring 99.5% uptime and horizontal scalability.
+
+
+WETECH DIGITAL | Software Engineer        April 2019 - March 2020.
+- Built scalable Spring Boot REST APIs and consumed them in React Native mobile applications.
+- Contributed to microservices architecture, ensuring modular and maintainable backend services with clear separation of concerns.
+- Maintained React Native applications with Redux state management, improving app stability and reducing crash rate by 30%.
+- Implemented CI/CD workflows using Git and Jenkins, reducing deployment time by 40%.
+- Collaborated with QA teams to improve test coverage from 40% to 70%, significantly reducing production incidents.
+
+CERTIFICATIONS & ACHIEVEMENTS
+- AWS Certified Cloud Practitioner | Credential ID: 85fbb7603d664e4d8bcc79f029007c5e | Amazon Web Services
+- Software Architecture and Design of Modern Large Scale Systems | Udemy
+
+
+EDUCATION
+Bachelor of Computer Applications (BCA) | Pune University | Graduated: 2016
+
+
+LANGUAGES
+English (Professional) | Hindi (Native) | Marathi (Native)
