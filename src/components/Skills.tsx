@@ -66,6 +66,7 @@ export default function Skills() {
                   src={item.icon}
                   alt={item.name}
                   fill
+                  sizes="40px"
                   className="object-contain group-hover:scale-110 transition-transform duration-200"
                   unoptimized
                 />

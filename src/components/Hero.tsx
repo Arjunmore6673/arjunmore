@@ -173,6 +173,7 @@ export default function Hero() {
                 src="/images/Arjun.jpg"
                 alt="Arjun More — Frontend Engineer"
                 fill
+                sizes="(max-width: 640px) 224px, 288px"
                 className="object-cover"
                 priority
               />
